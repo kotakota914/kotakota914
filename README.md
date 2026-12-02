@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="assets/name-grass.svg" width="100%" alt="KOTARO NAGAI（GitHub の草のマス目で描いた名前）">
+
 <a href="https://kotakota914.github.io/intro-site/">
   <img src="assets/hero.svg" width="100%" alt="永井 晃太朗。AI × 人間力。AIの力と人間力で、AI格差のない岐阜をつくる。">
 </a>
@@ -7,6 +9,7 @@
 [![自己紹介サイト](https://img.shields.io/badge/自己紹介サイト-kotakota914.github.io-111111?style=for-the-badge)](https://kotakota914.github.io/intro-site/)
 [![English](https://img.shields.io/badge/English-intro--site/en-2f6bff?style=for-the-badge)](https://kotakota914.github.io/intro-site/en/)
 [![GitHub followers](https://img.shields.io/github/followers/kotakota914?style=for-the-badge&label=Followers&color=1f9d6b)](https://github.com/kotakota914?tab=followers)
+[![Profile views](https://komarev.com/ghpvc/?username=kotakota914&label=Profile%20views&color=555555&style=for-the-badge)](https://github.com/kotakota914)
 
 </div>
 
@@ -25,6 +28,8 @@
 
 ## 🏆 ハッカソン・コンペ
 
+チームで作ったものは、自分の担当と、自分が書いたコミットへのリンクを載せています。
+
 #### [fitt0（フィット）](https://github.com/kotakota914/hackathon) — Tornado 2026
 
 [![Tornado 2026 企業賞](https://img.shields.io/badge/Tornado%202026-🏆%20企業賞-eca12c?style=flat-square)](https://github.com/kotakota914/hackathon)
@@ -34,7 +39,7 @@
 高齢者は話すだけで依頼でき、AI が足りない情報だけを聞き返します。完了した支援は、学生の実績として残ります。
 6 人チームの **PM** として、進捗報告会の設計、PRD、発表資料、質疑応答の準備をまとめました。
 
-> 🔗 [アプリを開く](https://fitt0-app.vercel.app) ・ [紹介動画（YouTube）](https://www.youtube.com/watch?v=nB_QOWTI4G8) ・ [画面一覧](https://github.com/kotakota914/hackathon/blob/main/docs/gallery.md)
+> 🔗 [アプリを開く](https://fitt0-app.vercel.app) ・ [紹介動画（YouTube）](https://www.youtube.com/watch?v=nB_QOWTI4G8) ・ [画面一覧](https://github.com/kotakota914/hackathon/blob/main/docs/gallery.md) ・ [自分のコミットを見る](https://github.com/kotakota914/hackathon/commits?author=kotakota914)
 
 > ![Expo](https://img.shields.io/badge/Expo%20/%20React%20Native%20Web-000020?style=flat-square&logo=expo&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![Claude API](https://img.shields.io/badge/Claude%20API-D97757?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 
@@ -47,7 +52,7 @@
 **現地の写真が集まる地図で行き先を選び、ボタン 1 つで 1 日の回り方を作る、旅行計画サービス。**
 楽しい「行き先選び」は人の手に残し、大変な「回り方を決める」だけを自動にします。AI には会話を条件に置き換えることだけを任せ、回る順番は自前の全通り計算で決めます。
 
-> 🔗 [アプリを開く](https://kz-2609.vercel.app/) ・ [デモ動画（YouTube）](https://youtu.be/t0KEnUDZ0Ag)
+> 🔗 [アプリを開く](https://kz-2609.vercel.app/) ・ [デモ動画（YouTube）](https://youtu.be/t0KEnUDZ0Ag) ・ [自分のコミットを見る](https://github.com/jphacks/kz_2609/commits?author=kotakota914)
 
 > ![Next.js](https://img.shields.io/badge/Next.js%2016-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![React](https://img.shields.io/badge/React%2019-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase%20/%20PostGIS-3ECF8E?style=flat-square&logo=supabase&logoColor=white) ![MapLibre](https://img.shields.io/badge/MapLibre%20GL%20JS-396CB2?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white)
 
@@ -134,12 +139,32 @@
 
 ---
 
+## 📊 GitHub の活動
+
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com/?user=kotakota914&hide_border=true&ring=2f6bff&fire=1f9d6b&currStreakLabel=111111)](https://git.io/streak-stats)
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kotakota914&theme=github#gh-light-mode-only" height="180" alt="コミットの多い言語">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kotakota914&theme=github&utcOffset=9#gh-light-mode-only" height="180" alt="コミットの多い時間帯（日本時間）">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=kotakota914&theme=github_dark#gh-dark-mode-only" height="180" alt="コミットの多い言語">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=kotakota914&theme=github_dark&utcOffset=9#gh-dark-mode-only" height="180" alt="コミットの多い時間帯（日本時間）">
+
+<a href="https://git.io/streak-stats">
+  <img src="https://streak-stats.demolab.com/?user=kotakota914&hide_border=true&ring=2f6bff&fire=1f9d6b&currStreakLabel=111111#gh-light-mode-only" alt="GitHub の連続記録">
+  <img src="https://streak-stats.demolab.com/?user=kotakota914&theme=github-dark-blue&hide_border=true&ring=2f6bff&fire=1f9d6b#gh-dark-mode-only" alt="GitHub の連続記録">
+</a>
+
+</div>
+
+GitHub を使い始めたのは 2026 年 6 月です。数字はまだ小さいので、中身は上の作品とコミットで見てもらえるとうれしいです。
+
+---
+
+<div align="center">
 
 **お話を聞いてみたい、一緒に何か作りたい。そんなときは気軽に連絡してください。**
 
 [![自己紹介サイト](https://img.shields.io/badge/自己紹介サイトを見る-kotakota914.github.io/intro--site-111111?style=for-the-badge)](https://kotakota914.github.io/intro-site/)
+
+<sub>いちばん上の名前の画像は、<a href="tools/make_name_grass.py">自作の Python スクリプト</a>で作っています。</sub>
 
 </div>
