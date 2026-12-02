@@ -15,6 +15,7 @@
 
 ## About
 
+**永井 晃太朗（ながい こうたろう / Kotaro Nagai）**
 金沢工業大学 情報理工学部 知能情報システム学科 1年。岐阜県出身です。
 データと AI の力（**AI**）と、人と信頼をつくる力（**人間力**）。この 2 本の路線で走っています。
 
@@ -71,11 +72,10 @@
 
 #### 機械学習コンペ
 
-![BitGrit 9位](https://img.shields.io/badge/BitGrit-223人中%209位（上位4%25）-2f6bff?style=flat-square)
+![BitGrit 9位](https://img.shields.io/badge/BitGrit%20AI免疫システム-223人中%209位（上位4%25）-2f6bff?style=flat-square)
 ![LAIME Kaggle Dojo](https://img.shields.io/badge/LAIME%20Kaggle%20Dojo-第3期生-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
 
-- **BitGrit のコンペで 223 人中 9 位（上位 4%）**。LightGBM を中心に、特徴量とパラメータの調整を重ねました。
-- [**BitGrit「AI 免疫システム」**](https://github.com/kotakota914/bitgrit-ai-immune-system)：危険発話を検出する二値分類。エンコーダ 7 種のアンサンブルから、Qwen の QLoRA とソフト擬似ラベルへ進めた解法をまとめています。
+- [**BitGrit「AI 免疫システム」チャレンジ**](https://github.com/kotakota914/bitgrit-ai-immune-system)で **223 人中 9 位（上位 4%）**。危険発話を検出する二値分類のコンペで、特徴量とモデルの調整を重ねました。解法をリポジトリにまとめています。
 - **LAIME Kaggle Dojo 第 3 期生**として、Kaggle Grandmaster・Master の指導のもとでメダル獲得を目指しています。
 
 ---
