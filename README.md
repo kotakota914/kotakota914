@@ -153,6 +153,9 @@
   <img src="https://streak-stats.demolab.com/?user=kotakota914&theme=github-dark-blue&hide_border=true&ring=2f6bff&fire=1f9d6b#gh-dark-mode-only" alt="GitHub の連続記録">
 </a>
 
+<img src="https://raw.githubusercontent.com/kotakota914/kotakota914/output/github-contribution-grid-snake.svg#gh-light-mode-only" width="100%" alt="草のマス目をヘビが食べていくアニメーション">
+<img src="https://raw.githubusercontent.com/kotakota914/kotakota914/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only" width="100%" alt="草のマス目をヘビが食べていくアニメーション">
+
 </div>
 
 GitHub を使い始めたのは 2026 年 6 月です。数字はまだ小さいので、中身は上の作品とコミットで見てもらえるとうれしいです。
