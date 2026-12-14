@@ -106,9 +106,10 @@
 | 2026.08 | ⚫ | Hackit 2026 に、運営と出場の両方で参加 |
 | 2026.09 | ⚫ | **Tornado 2026 で企業賞**（fitt0・6 人チームの PM） |
 | 2026.09 | 🔵 | **BitGrit のコンペで 223 人中 9 位** |
-| 2026.10 | ⚫ | JPHACKS 2026 に出場（TravelSeek）。Gnomatic で石川県の AI・DX 推進に参加 |
+| 2026.10 | ⚫ | JPHACKS 2026 に出場（TravelSeek）。Gnomatic で石川県の AI・DX 推進に参加（12 月からは、やりたいことを定め直すために休止中） |
 | 2026.11 | ⚫ | DevFest GDGoC Japan Hackathon 2026（プロテインで乾杯）。シフト管理アプリを iOS アプリに |
 | 2026.11 | 🔵 | LAIME Kaggle Dojo 第 3 期生 |
+| 2026.11 | 🟢 | 東京の技術カンファレンス [BTCONJP 2026](https://btcon.jp/) に参加。Developers Hub のスポンサーチームとして、実際にカンファレンスへ足を運んだ |
 | これから | ⚫ | シフト管理アプリを App Store で公開し、学生ステーションのスタッフ約 50 人で本格運用へ |
 
 ---
